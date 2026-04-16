@@ -1,0 +1,12 @@
+{% extends "store/main.html" %}
+
+
+
+
+
+{% block content %}
+  <h2>Payment Successful!</h2>
+  <p>Thank you for your payment, {{ order.customer.name }}.</p>
+  <p>Transaction Reference: {{ order.reference }}</p>
+  <a href="{% url 'store' %}">Return to Store</a>
+{% endblock %}
